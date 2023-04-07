@@ -10,7 +10,7 @@ First of all lets talk about the format - .yml or .yaml. It is basically just a 
 
 In our files the structure will be quite repetitive - some category name followed by ":" and then members of this category enumerated using "-".
 
-## domain.yml :ballot_box_with_check: <a id='domain.yml'></a>
+## domain.yml ☑️ <a id='domain.yml'></a>
 The two big parts of this file that are of interest to us are:
 - intents
 - responses
