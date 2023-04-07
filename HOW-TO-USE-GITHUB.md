@@ -1,4 +1,4 @@
-# Feeling safe in your branch :heart_decoration: <a id='branch'></a>
+# Feeling safe in your branch 🦺 <a id='branch'></a>
 
 When you want to make any change in this project, always think of doing these changes in your own branch - your own copy of the existing version.
 
