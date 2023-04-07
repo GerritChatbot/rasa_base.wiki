@@ -42,7 +42,7 @@ responses:
 ```
 You can always repeat the same naming patterns based on what is already in the file, you don't have to remember it.
 
-## nlu.yml :art: <a id='nlu.yml'></a>
+## nlu.yml 🎨 <a id='nlu.yml'></a>
 
 Each intent that we have listed inside our domain should be also defined in nlu.yml file along with examples of what kind of sentences will trigger this intent. The examples should ideally reflect what real people will be asking. We do not know that yet, so we just guess and try to add whatever we feel might be the right example.
 
@@ -91,7 +91,7 @@ Each intent represent some topic that people might ask our chatbot about. In ide
 
 Eventually we will make our chatbot more complex and more helpful. For now we will be satisfied with a simple question-answer model for conversations.
 
-## rules.yml :triangular_ruler: <a id='rules.yml'></a>
+## rules.yml 📐 <a id='rules.yml'></a>
 
 They bring intents and responses together - in this file we simply declare which recognised intent will get which answer. For now we will be using a simple rule based
 communication with one intent being tied to one response. However one day we might want to switch to a more complicated format like dialog trees.
