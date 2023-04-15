@@ -30,9 +30,7 @@ When you are in the main repository, you will see selection similar as below:
 
 ![image](https://user-images.githubusercontent.com/71963709/197876117-c5a22d6d-e26c-43af-bd5c-595d8c1a1cf0.png)
 
-Make sure you are in the **main** branch. Then you click the green button:
-
-Then copy the link of the project:
+Make sure you are in the **main** branch. Then you click the green button and copy the link of the project:
 
 ![image](https://user-images.githubusercontent.com/71963709/232206126-d4534671-c54c-4a14-b5da-3421a38c2e56.png)
 
