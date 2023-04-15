@@ -12,6 +12,7 @@ Please follow [this general tutorial](https://www.tutorialspoint.com/how-to-inst
 ![image](https://user-images.githubusercontent.com/71963709/232205588-688f6d19-68fc-45a2-88ee-6e05427a022b.png)
 
 # Download project 💾 <a id='download_project'></a>
+### Get PyCharm
 Just like you work with R code within RStudio, you can work with Python code within Pycharm. Download the [PyCharm Community Edition](https://download.jetbrains.com/python/pycharm-community-2023.1.exe?_ga=2.92685467.746287484.1681551717-9570591.1681551717). 
 
 Next you want to download the entire GitHub project to your own (we call it "local") machine (so that you can work on it inside PyCharm).
@@ -24,7 +25,7 @@ In the URL box you want to type a link from GitHub.
 
 ![image](https://user-images.githubusercontent.com/71963709/232207831-900cecc2-2a7d-4e77-8645-29a5716b2e09.png)
 
-You can get it like this:
+### Get link from GitHub
 
 When you are in the main repository, you will see selection similar as below:
 
@@ -34,7 +35,10 @@ Make sure you are in the **main** branch. Then you click the green button and co
 
 ![image](https://user-images.githubusercontent.com/71963709/232206126-d4534671-c54c-4a14-b5da-3421a38c2e56.png)
 
-That is the link you want to type in the URL box. You can also choose a specific location where you will find the project.
+That is the link you want to type in the URL box. 
+
+### Last steps
+With the URL box filed with link from gitHub you are almost set. You can choose a specific location where you will find the project, but do not have to. Once done you just click on "Clone" button.
 
 It might give you a warning that you need to install Git. Just do it, it should take a few seconds.
 # Create & Activate virtual environment 💬 <a id='virtual_environment'></a>
