@@ -22,6 +22,6 @@ Eventually you will see within your Telegram app that BotFather created a bot fo
 # Edit credentials
 With your bot created, you just need to follow [this tutorial](https://amilrubasinghe.medium.com/rasa-chatbot-connects-with-your-telegram-account-e2e61f4264d4). The channel will be the custom telegram channel, please within the url key (the part before webhook) is not going to be telegram, but custom_telegram. Also note that the values are inserted as strings, so within "".
 
-For ngrok, be sure to use "ngrok http 5005"
+For ngrok, be sure to use `ngrok http 5005`. Ngrok can be downloaded [here](https://ngrok.com/download).
 
 What will now happen is, that when you run a rasa server, it will connect to the bot you have set up in the credentials, via ngrok. You have run a rasa server on your local device and when you chat with the created bot, it will respond using whatever model you have created for it. Perfect for testing!
