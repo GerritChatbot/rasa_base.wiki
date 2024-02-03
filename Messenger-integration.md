@@ -17,3 +17,6 @@ Prerequisites:
 - "App settings" -> "Basic" actually has a secret which I can find
 
 https://developers.facebook.com/docs/messenger-platform/webhooks#development-mode
+
+it seems my personal account does not count as dev account
+https://developers.facebook.com/docs/development/register/
