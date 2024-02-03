@@ -15,3 +15,5 @@ Prerequisites:
 
 - Page Access Token
 - "App settings" -> "Basic" actually has a secret which I can find
+
+https://developers.facebook.com/docs/messenger-platform/webhooks#development-mode
