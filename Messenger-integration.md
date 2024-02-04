@@ -20,3 +20,9 @@ https://developers.facebook.com/docs/messenger-platform/webhooks#development-mod
 
 it seems my personal account does not count as dev account
 https://developers.facebook.com/docs/development/register/
+---
+
+todo
+[] jinja template
+[] add credentials to github secrets
+[] publish
